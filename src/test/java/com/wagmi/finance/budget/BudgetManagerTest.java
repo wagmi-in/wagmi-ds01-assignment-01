@@ -1,4 +1,4 @@
-package test.java.com.wagmi.finance.budget;
+package com.wagmi.finance.budget;
 
 import static org.junit.jupiter.api.Assertions.*;
 

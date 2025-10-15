@@ -4,6 +4,5 @@ test\java\com\wagmi\finance\alg\SortersTest.class
 test\java\com\wagmi\finance\ds\DoublyLinkedTransactionsTest.class
 com\wagmi\finance\alg\SearchTest.class
 test\java\com\wagmi\finance\app\FinanceAppSmokeTest.class
-test\java\com\wagmi\finance\budget\BudgetManagerTest.class
 test\java\com\wagmi\finance\integration\FinanceSystemIntegrationTest.class
 test\java\com\wagmi\finance\recursion\RecursionUtilsTest.class
